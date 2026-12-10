@@ -2,6 +2,7 @@ local ensure_installed = {
     "lua", "vim", "vimdoc",
     "rust",
     "java",
+    "swift",
     "typescript", "javascript", "tsx",
     "json", "yaml", "toml",
     "bash", "markdown", "markdown_inline",
